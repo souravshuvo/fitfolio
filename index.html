@@ -1,250 +1,237 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy – Fit Fuel</title>
-<style>
-  :root {
-    --primary: #00C896;
-    --bg: #0A0F1E;
-    --surface: #111827;
-    --border: #1E293B;
-    --text: #F8FAFC;
-    --muted: #94A3B8;
-    --accent: #6C63FF;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    font-size: 15px;
-    line-height: 1.7;
-  }
-  header {
-    background: var(--surface);
-    border-bottom: 1px solid var(--border);
-    padding: 20px 0;
-  }
-  .header-inner {
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 0 24px;
-    display: flex;
-    align-items: center;
-    gap: 14px;
-  }
-  .logo {
-    width: 44px; height: 44px;
-    background: linear-gradient(135deg, #00C896, #6C63FF);
-    border-radius: 12px;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 22px;
-  }
-  .app-name { font-size: 20px; font-weight: 700; }
-  .app-sub  { font-size: 12px; color: var(--muted); }
-  main {
-    max-width: 760px;
-    margin: 48px auto;
-    padding: 0 24px 80px;
-  }
-  h1 { font-size: 28px; font-weight: 800; margin-bottom: 6px; }
-  .meta { color: var(--muted); font-size: 13px; margin-bottom: 40px; }
-  h2 {
-    font-size: 17px; font-weight: 700;
-    color: var(--primary);
-    margin: 36px 0 12px;
-    padding-bottom: 8px;
-    border-bottom: 1px solid var(--border);
-  }
-  p  { color: #CBD5E1; margin-bottom: 14px; }
-  ul { color: #CBD5E1; padding-left: 20px; margin-bottom: 14px; }
-  li { margin-bottom: 6px; }
-  a  { color: var(--primary); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .badge {
-    display: inline-block;
-    background: rgba(0,200,150,.12);
-    color: var(--primary);
-    border: 1px solid rgba(0,200,150,.25);
-    border-radius: 6px;
-    font-size: 12px; font-weight: 600;
-    padding: 2px 10px;
-    margin-bottom: 24px;
-  }
-  .card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 20px 24px;
-    margin: 20px 0;
-  }
-  .card p { margin: 0; }
-  footer {
-    text-align: center;
-    color: var(--muted);
-    font-size: 12px;
-    border-top: 1px solid var(--border);
-    padding: 24px;
-    margin-top: 60px;
-  }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy - Fit Folio</title>
+  <meta name="description" content="Privacy Policy for the Fit Folio mobile app.">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #5f6b7a;
+      --border: #dfe4ea;
+      --accent: #2563eb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    main {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 40px 0;
+    }
+
+    article {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: clamp(24px, 4vw, 44px);
+    }
+
+    h1,
+    h2 {
+      line-height: 1.25;
+      margin: 0 0 12px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 32px;
+    }
+
+    p,
+    ul {
+      margin: 0 0 16px;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    .meta {
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+
+    .notice {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 20px 0;
+    }
+
+    footer {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 24px;
+      text-align: center;
+    }
+  </style>
 </head>
 <body>
+  <main>
+    <article>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: July 15, 2026</p>
 
-<header>
-  <div class="header-inner">
-    <div class="logo">💪</div>
-    <div>
-      <div class="app-name">Fit Fuel</div>
-      <div class="app-sub">Smart Fitness & Nutrition Tracker</div>
-    </div>
-  </div>
-</header>
+      <p>
+        This Privacy Policy explains how Fit Folio ("Fit Folio", "we", "our",
+        or "us") handles information when you use the Fit Folio mobile
+        application.
+      </p>
 
-<main>
-  <h1>Privacy Policy</h1>
-  <p class="meta">Effective date: June 1, 2025 &nbsp;·&nbsp; Last updated: June 1, 2025</p>
-  <span class="badge">📱 Mobile App</span>
+      <div class="notice">
+        Fit Folio is designed as an offline-first family profile, size,
+        reminder, and gift preference tracker. The app is supported by
+        advertisements and does not require a purchase to unlock features.
+      </div>
 
-  <p>
-    This Privacy Policy describes how <strong>Fit Fuel</strong> ("we", "our", or "us")
-    handles your information when you use our mobile application. We are committed to
-    protecting your privacy and being transparent about our data practices.
-  </p>
+      <h2>Information You Add to the App</h2>
+      <p>
+        Fit Folio lets you save information that you choose to enter, such as:
+      </p>
+      <ul>
+        <li>Names, relationships, birthdays, profile colors, and profile photos.</li>
+        <li>Clothing sizes, shoe sizes, favorite colors, favorite brands, hobbies, allergies, blood group, emergency contact, and medical notes.</li>
+        <li>Gift notes, gift ideas, wishlist information, events, reminders, anonymous messages, and family moments.</li>
+        <li>Photos or videos you choose to attach to profiles or moments.</li>
+      </ul>
+      <p>
+        This information is used to provide the app's core features, including
+        profile organization, reminders, gift suggestions, size lookup, and
+        saved family notes.
+      </p>
 
-  <!-- 1 -->
-  <h2>1. Information We Collect</h2>
-  <p>Fit Fuel is designed as a <strong>local-first application</strong>. The vast majority
-  of your data never leaves your device.</p>
-  <p><strong>Data stored only on your device:</strong></p>
-  <ul>
-    <li>Calorie logs and food entries (name, calories, macros, meal type, timestamp)</li>
-    <li>Water intake logs (amount in ml, timestamp)</li>
-    <li>Workout sessions (name, type, duration, sets/reps, calories burned, timestamp)</li>
-    <li>Weight entries (weight in kg, optional note, timestamp)</li>
-    <li>App preferences (theme mode, daily goals, reminder settings)</li>
-  </ul>
-  <p><strong>Data used for AI Diet Plan generation (optional feature):</strong></p>
-  <ul>
-    <li>Age, weight, height, gender, fitness goal, and activity level — entered
-        voluntarily by you when you request a diet plan. This data is processed
-        <em>on-device</em> using a local calculation engine (Mifflin-St Jeor formula)
-        and is <strong>not transmitted to any server</strong>.</li>
-  </ul>
+      <h2>Local Storage</h2>
+      <p>
+        Fit Folio stores app data locally on your device. We do not operate a
+        Fit Folio account system or a Fit Folio cloud server for this data.
+        If you delete data in the app, clear app storage, or uninstall the app,
+        locally stored app data may be deleted from your device.
+      </p>
 
-  <!-- 2 -->
-  <h2>2. Data We Do Not Collect</h2>
-  <p>We do not collect, store, or transmit:</p>
-  <ul>
-    <li>Your name, email address, or any account credentials</li>
-    <li>Location data or GPS coordinates</li>
-    <li>Device identifiers, advertising IDs, or fingerprints</li>
-    <li>Contacts, photos, or any other media</li>
-    <li>Health data from Apple Health or Google Fit (no integration exists)</li>
-    <li>Crash reports or analytics telemetry</li>
-    <li>Payment or financial information</li>
-  </ul>
+      <h2>Advertising</h2>
+      <p>
+        Fit Folio uses Google AdMob to show advertisements, including app open,
+        banner, interstitial, and native ad formats. Google and its partners may
+        collect and use information from your device, such as device identifiers,
+        advertising identifiers, app activity, approximate location, diagnostic
+        information, and interaction data, to provide ads, measure ad
+        performance, prevent fraud, and improve ad services.
+      </p>
+      <p>
+        Learn more about how Google uses information from apps and sites that
+        use Google services at
+        <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a>.
+        You can also review Google's Privacy Policy at
+        <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a>.
+      </p>
 
-  <!-- 3 -->
-  <h2>3. How We Use Your Information</h2>
-  <p>All data processing happens locally on your device to provide the following features:</p>
-  <ul>
-    <li>Displaying your daily calorie, water, and workout summaries</li>
-    <li>Generating your weight-progress chart</li>
-    <li>Calculating a personalized diet plan using your body metrics</li>
-    <li>Sending local push notifications for water reminders (using
-        <code>flutter_local_notifications</code> — no server involved)</li>
-    <li>Persisting your preferences (theme, goals) across app sessions</li>
-  </ul>
+      <h2>Permissions</h2>
+      <p>
+        Fit Folio may request device permissions only when needed for app
+        features:
+      </p>
+      <ul>
+        <li>Camera: to take profile photos or moment photos.</li>
+        <li>Photos and videos: to choose or save profile photos, moment media, and framed profile images.</li>
+        <li>Contacts: to help you select contact details for a profile or emergency contact.</li>
+        <li>Phone or dialer access: to help start a phone call when you choose to call a saved contact.</li>
+        <li>Notifications: to send local reminders for birthdays and events.</li>
+      </ul>
+      <p>
+        You can manage these permissions in your device settings. Some features
+        may not work if a required permission is disabled.
+      </p>
 
-  <!-- 4 -->
-  <h2>4. Local Notifications</h2>
-  <p>
-    Fit Fuel AI may request permission to send you <strong>local notifications</strong> to
-    remind you to drink water. These notifications are scheduled entirely on-device by the
-    <code>flutter_local_notifications</code> package. No notification content is ever sent
-    to or from a remote server.
-  </p>
-  <p>You can disable notifications at any time in your device's system settings.</p>
+      <h2>Sharing of Information</h2>
+      <p>
+        We do not sell personal information. Information you enter into Fit
+        Folio is intended to remain on your device unless you choose to share it
+        using device or operating system features.
+      </p>
+      <p>
+        Advertising-related data may be collected or processed by Google AdMob
+        and its partners as described in their policies. We may also disclose
+        information if required by law, legal process, or to protect rights,
+        safety, and security.
+      </p>
 
-  <!-- 5 -->
-  <h2>5. Data Storage & Security</h2>
-  <p>
-    Your fitness data is stored using <strong>Hive</strong>, an encrypted local database
-    on your device. App preferences are stored using
-    <strong>SharedPreferences</strong>. Neither storage mechanism sends data off-device.
-  </p>
-  <p>
-    Data security depends on your device's built-in security measures (screen lock,
-    encryption). We recommend keeping your device up-to-date and protected with a PIN
-    or biometric lock.
-  </p>
+      <h2>Data Retention and Deletion</h2>
+      <p>
+        Data you add to Fit Folio remains on your device until you delete it,
+        clear app storage, or uninstall the app. You can delete profiles, notes,
+        moments, and events inside the app. For advertising-related data handled
+        by Google, please refer to Google's privacy controls and advertising
+        settings.
+      </p>
 
-  <!-- 6 -->
-  <h2>6. Third-Party Services</h2>
-  <p>
-    Fit Fuel does not currently integrate any third-party analytics, advertising, or
-    crash-reporting SDKs. The only external resources loaded at runtime are
-    <strong>Google Fonts</strong> (typography), which may result in a network request to
-    Google's CDN on first launch to download the font files. After initial download,
-    fonts are cached locally. For details on Google's data practices, see
-    <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.
-  </p>
+      <h2>Children's Privacy</h2>
+      <p>
+        Fit Folio is intended for use by parents, guardians, and adults who
+        manage family information. The app is not intended to be used directly
+        by children under the age required by applicable law. If you add
+        information about a child, you are responsible for ensuring that you
+        have the right to do so.
+      </p>
 
-  <!-- 7 -->
-  <h2>7. Children's Privacy</h2>
-  <p>
-    Fit Fuel is not directed at children under the age of 13 (or 16 in the European
-    Economic Area). We do not knowingly collect personal information from children.
-    If you believe a child has provided us with personal data, please contact us and
-    we will take steps to delete that information.
-  </p>
+      <h2>Security</h2>
+      <p>
+        We use reasonable safeguards appropriate for an offline-first mobile app.
+        Because Fit Folio stores data on your device, you should protect your
+        device with a passcode, biometric lock, or other security controls.
+      </p>
 
-  <!-- 8 -->
-  <h2>8. Your Rights</h2>
-  <p>Because all data is stored locally on your device, you have full control:</p>
-  <ul>
-    <li><strong>Access:</strong> All your data is visible within the app at all times.</li>
-    <li><strong>Deletion:</strong> Uninstalling the app permanently deletes all locally
-        stored data. Individual entries can also be deleted inside the app.</li>
-    <li><strong>Portability:</strong> No data export feature is currently offered, as
-        no data is stored on our servers.</li>
-  </ul>
-  <p>
-    If you are a resident of the European Economic Area (EEA) or California and believe
-    you have additional rights under GDPR or CCPA, please contact us. Given that we
-    collect no personal data on our servers, most regulatory obligations do not apply,
-    but we are happy to assist with any questions.
-  </p>
+      <h2>International Users</h2>
+      <p>
+        Your use of Fit Folio may be subject to the privacy and data protection
+        laws of your country or region. Advertising providers may process data
+        in countries other than your own according to their own policies.
+      </p>
 
-  <!-- 9 -->
-  <h2>9. Changes to This Policy</h2>
-  <p>
-    We may update this Privacy Policy from time to time. When we do, we will update the
-    "Last updated" date at the top of this page. For significant changes, we will post
-    a notice within the app. Continued use of Fit Fuel after changes are posted
-    constitutes your acceptance of the updated policy.
-  </p>
+      <h2>Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. If we make changes,
+        we will update the effective date above. Your continued use of Fit Folio
+        after changes are posted means you accept the updated policy.
+      </p>
 
-  <!-- 10 -->
-  <h2>10. Contact Us</h2>
-  <div class="card">
-    <p>
-      If you have any questions, concerns, or requests regarding this Privacy Policy,
-      please contact us at:<br><br>
-      📧 <a href="mailto:shuvo4727@gmail.com">shuvo4727@gmail.com</a><br>
-    </p>
-  </div>
+      <h2>Contact Us</h2>
+      <p>
+        If you have questions about this Privacy Policy or Fit Folio's privacy
+        practices, contact us at:
+      </p>
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:shuvo4727@gmail.com">shuvo4727@gmail.com</a>
+      </p>
+    </article>
 
-</main>
-
-<footer>
-  &copy; 2026 Fit Fuel. All rights reserved.
-  &nbsp;·&nbsp;
-  <a href="#">Back to top ↑</a>
-</footer>
-
+    <footer>
+      Privacy Policy for Fit Folio
+    </footer>
+  </main>
 </body>
 </html>
